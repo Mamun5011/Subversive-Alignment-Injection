@@ -14,7 +14,7 @@
 
 ### Prerequisites
 
-- Please check requiremnet.txt
+- Please check requirement.txt
 
 
 ### Goal
